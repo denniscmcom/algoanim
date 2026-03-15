@@ -1,43 +1,55 @@
+# Algoanim
 
-# algo-animator
+An interactive sorting algorithm visualizer built in C with OpenGL, GLUT, and
+FreeType.
 
-An interactive program to visualize sorting algorithms. Developed in C using OpenGL, GLUT and FreeType. I also made a video about this project -> [Youtube](https://youtu.be/KvOI88s-FsU).
+![Unsorted](https://public.denniscm.com/repositories/algoanim/unsorted.png)
+![Sorted](https://public.denniscm.com/repositories/algoanim/sorted.png)
 
-This project is inspired by the video of Timo Bingmann called [15 sorting algorithms in 6 minutes](https://www.youtube.com/watch?v=kPRA0W1kECg)
+## Features
 
-![alt text](.github/1.png)
-![alt text](.github/2.png)
+- Bubble sort, selection sort, quick sort, insertion sort.
+- Real-time visualization with adjustable speed.
+- Step-by-step mode for inspecting individual comparisons.
+- Comparison counter.
+- Configurable window size and bar dimensions.
 
-## Usage
+## Build & Run
 
-### Compile
+Requires OpenGL, GLUT, FreeType, and CMake.
 
-    mkdir build
-    cd build
-    cmake ..
-    make
+```
+mkdir build && cd build
+cmake ..
+make
+```
 
-Currently I've only tested this project on Linux. However, I would like to prepare it so that it can be used on Mac and Windows. However, my cross-platform experience is almost non-existent. Maybe in the future I'll check how to do it.
+### Options
 
-### Run
+```
+./algoanim [WINDOW_WIDTH] [WINDOW_HEIGHT] [RECTANGLE_WIDTH] [SPACE_BETWEEN]
+```
 
-To customize the program you can pass the following arguments.
+Defaults: 1920x1080, 5px bars, 1px spacing.
 
-    ./algo_animator WINDOW_WIDTH WINDOW_HEIGHT RECTANGLE_WIDTH SPACE_BETWEEN_RECTANGLES
+### Example
 
-The default values are:
+```
+./algoanim 1920 1080 50 3
+```
 
-    WINDOW_WIDTH = 1920
-    WINDOW_HEIGHT = 1080
-    RECTANGLE_WIDTH = 5
-    SPACE_BETWEEN_RECTANGLES = 1
+## Controls
 
-Run the program in a window with width of 1920 pixels and height of 1080 pixels, fit the screen with rectangles with width of 50 pixels, and add a space between rectangles of 3 pixels.
+| Key | Action |
+|-----|--------|
+| a/s | Select algorithm |
+| u/d | Adjust speed |
+| Enter | Run / Resume |
+| p | Pause |
+| q | Toggle step-by-step mode |
+| r | Reset |
 
-    ./algo_animator 1920 1080 50 3
+## References
 
-# Notes
-
-This project has not been designed to compare the speed of the algorithms side by side. The main objective is the visualization of the algorithms for educational purposes.
-
+Inspired by [15 Sorting Algorithms in 6 Minutes](https://www.youtube.com/watch?v=kPRA0W1kECg) by Timo Bingmann.
 
